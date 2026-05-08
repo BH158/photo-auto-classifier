@@ -1,0 +1,14 @@
+# 照片原始文件（大体积）
+*.CR3
+*.cr3
+*.RAW
+*.raw
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 系统文件
+.DS_Store
+Thumbs.db
